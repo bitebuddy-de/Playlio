@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#41b9ff"/><stop offset="1" stop-color="#c6f4ff"/></linearGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#535c70"/><stop offset="1" stop-color="#161c2b"/></linearGradient>
+    <linearGradient id="car" x2="1" y2="1"><stop stop-color="#b9ff55"/><stop offset="1" stop-color="#42c99a"/></linearGradient>
+    <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#07101b" stop-opacity=".5"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="17"/></filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <circle cx="930" cy="125" r="72" fill="#fff4b1" opacity=".8"/>
+  <path d="M0 400 180 235l118 115 205-220 212 235 151-138 334 231v217H0Z" fill="#73a9c5"/>
+  <path d="m155 259 25-24 34 33-24-9-17 20Zm327-129 21-1 35 40-28-15-19 18Zm380 102 26-23 34 42-33-17-20 17Z" fill="#f5fdff"/>
+  <path d="M0 433 243 326l170 106 209-159 221 162 188-100 169 105v235H0Z" fill="#526e83"/>
+  <path d="M0 488 232 400l196 107 204-100 173 87 189-79 206 81v179H0Z" fill="#263a4d"/>
+  <path d="M412 675 504 444l42-135h111l46 136 101 230Z" fill="url(#road)"/>
+  <path d="m508 445 38-136h111l46 136" stroke="#e9f2f3" stroke-width="8" stroke-dasharray="28 22" opacity=".8"/>
+  <path d="M404 675 492 444l54-135" stroke="#b9ff55" stroke-width="9" opacity=".9"/><path d="m814 675-111-230-47-136" stroke="#ff965c" stroke-width="9" opacity=".9"/>
+  <ellipse cx="612" cy="539" rx="173" ry="38" fill="#101827" opacity=".55" filter="url(#shadow)"/>
+  <g transform="translate(0 8)"><path d="m492 503 34-48 59-25h72l54 27 32 46-13 25H503Z" fill="url(#car)" stroke="#172538" stroke-width="9" stroke-linejoin="round"/><path d="m557 458 38-16h52l35 18-21 25h-88Z" fill="#152b46"/><path d="M526 481h206" stroke="#edffbd" stroke-width="8"/><path d="M517 509h222v22H517Z" fill="#263549"/><circle cx="550" cy="526" r="22" fill="#111722" stroke="#c2d2da" stroke-width="7"/><circle cx="697" cy="526" r="22" fill="#111722" stroke="#c2d2da" stroke-width="7"/></g>
+  <path d="M0 0h1200v675H0z" fill="url(#edge)" opacity=".12"/>
+</svg>
